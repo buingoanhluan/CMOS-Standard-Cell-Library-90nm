@@ -191,10 +191,10 @@ The original Verilog source can also be simulated independently of Cadence. See 
 - [Bùi Ngô Anh Luân](https://github.com/buingoanhluan)
 - Võ Gia Triết
 
-Course:     Analog Integrated Circuit Design Laboratory (AICL413164)
-Department: Faculty of Electrical and Electronics Engineering
-School:     Ho Chi Minh City University of Technology and Education (HCMUTE)
-Supervisor: Assoc. Prof. Dr. Võ Minh Huân. Original report: December 2025 (Vietnamese).
+- Course:     Analog Integrated Circuit Design Laboratory (AICL413164)
+- Department: Faculty of Electrical and Electronics Engineering
+- School:     Ho Chi Minh City University of Technology and Education (HCMUTE)
+- Supervisor: Assoc. Prof. Dr. Võ Minh Huân. Original report: December 2025 (Vietnamese).
 
 ## Sharing and licensing
 
