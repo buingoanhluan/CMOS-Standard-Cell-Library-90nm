@@ -1,0 +1,4 @@
+cell,total_uW,static_uW,dynamic_uW
+NAND2,2.018,0.01292,2.005
+NOR2,3.182,0.9839,2.198
+XOR2,10.22,1.049,9.171

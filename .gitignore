@@ -1,0 +1,27 @@
+# Cadence runtime / lock / backup files
+*.cdslck*
+*.oa-
+*.cfg%
+*~
+CDS.log*
+virtuoso.log*
+spectre.out
+*.log
+*.raw/
+psf/
+psfbin/
+simulation/
+netlist/
+*.vcd
+*.vvp
+build/
+# Keep environment-specific setup and restricted material local
+/cadence/cds.lib
+/cadence/PDK/
+/docs/private/
+*.lic
+.env
+# OS artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini

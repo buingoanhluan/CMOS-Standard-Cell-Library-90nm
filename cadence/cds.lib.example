@@ -1,0 +1,3 @@
+# Add your site's existing PDK/library definitions before starting Virtuoso.
+# INCLUDE /absolute/path/to/site/cds.lib
+DEFINE standardcell ./standardcell
