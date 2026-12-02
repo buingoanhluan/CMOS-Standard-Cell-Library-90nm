@@ -198,4 +198,4 @@ The original Verilog source can also be simulated independently of Cadence. See 
 
 ## Sharing and licensing
 
-No open-source license is granted by this repository package. Obtain approval from the project contributors and follow course, institutional and Cadence/PDK redistribution terms before public sharing. The original report contains student IDs and is excluded from Git by default. See [documentation](docs/workflow.md) for its local location and publication precautions.
+No open-source license is granted by this repository package. Obtain approval from the project contributors and follow course, institutional and Cadence/PDK redistribution terms before public sharing. See [documentation](docs/workflow.md) for its local location and publication precautions.
